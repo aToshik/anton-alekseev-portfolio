@@ -44,6 +44,10 @@
    "givenName": "Anton",
    "familyName": "Alekseev",
    "jobTitle": "Senior Product Designer",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "Orb Security"
+   },
    "url": "https://antonalekseev.design/",
    "description": "Senior Product Designer with 9+ years in B2B SaaS. Translating complex B2B systems into self-service experiences that scale: data-dense platforms, InsurTech, AI-native design systems.",
    "email": "mailto:aa.nooker@gmail.com",
@@ -489,12 +493,12 @@ a, button, .case-card, .tool-card, .role-card { touch-action: manipulation; -web
 .tool-nm { margin-top: 6px; }
 
 /* ---- JOURNEY ---- */
-.timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 18px; position: relative; }
+.timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 18px; position: relative; }
 .tl-node { display: flex; flex-direction: column; gap: 14px; }
 .tl-years { font-family: var(--mono); font-size: 10px; letter-spacing: .06em; color: var(--label); text-align: center; }
 .tl-line { position: relative; height: 1px; background: var(--border); }
 .tl-line::before { content: ''; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 9px; height: 9px; border-radius: 1px; background: var(--accent); box-shadow: 0 0 0 3px var(--panel); }
-.role-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+.role-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; align-items: stretch; }
 /* Mobile timeline: vertical line on the left, one square per card (hidden on desktop, where .timeline runs on top) */
 .rl-mark { display: none; }
 .role-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; min-height: 316px; display: flex; flex-direction: column; gap: 14px; outline-offset: 2px; transition: border-color .25s ease, background .25s ease, transform .25s ease, box-shadow .25s ease; }
@@ -634,7 +638,6 @@ a, button, .case-card, .tool-card, .role-card { touch-action: manipulation; -web
     <a href="/work">Work</a>
   </div>
   <div class="nav-right">
-    <span class="nav-status"><span class="dot-sm"></span><span>Open to work</span></span>
     <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle dark / light theme" aria-keyshortcuts="T" aria-pressed="false">
       <svg class="icon-moon lu lu-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
       <svg class="icon-sun lu lu-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><g class="lu-rays"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></g></svg>
@@ -679,7 +682,7 @@ a, button, .case-card, .tool-card, .role-card { touch-action: manipulation; -web
     <!-- HERO -->
     <section class="card hero po" id="hero" aria-labelledby="hero-name" data-cx=".5" data-cy=".37" data-rw=".058" data-rh=".1" data-minx=".02" data-maxx=".98">
       <canvas id="poCanvas" aria-hidden="true"></canvas>
-      <p class="hero-eyebrow"><span class="a">Senior Product Designer</span><span class="dot-sm"></span><span class="b">Petah Tikva, Israel</span></p>
+      <p class="hero-eyebrow"><span class="a">Senior Product Designer at Orb Security</span><span class="dot-sm"></span><span class="b">Petah Tikva, Israel</span></p>
       <h1 id="hero-name">Anton Alekseev<span class="dot">.</span></h1>
       <div class="hero-bottom">
         <p class="hero-tagline">Translating complex B2B systems into <span class="nw">self-service</span> experiences that scale.</p>
@@ -907,6 +910,7 @@ a, button, .case-card, .tool-card, .role-card { touch-action: manipulation; -web
         <div class="tl-node"><span class="tl-years">2017 — 2021</span><span class="tl-line"></span></div>
         <div class="tl-node"><span class="tl-years">2021 — 2022</span><span class="tl-line"></span></div>
         <div class="tl-node"><span class="tl-years">2022 — 2026</span><span class="tl-line"></span></div>
+        <div class="tl-node"><span class="tl-years">2026 — Now</span><span class="tl-line"></span></div>
       </div>
       <div class="role-grid stagger">
         <article class="role-card">
@@ -929,6 +933,13 @@ a, button, .case-card, .tool-card, .role-card { touch-action: manipulation; -web
           <div class="role-dates">Jul 2022 — Jul 2026</div>
           <h3 class="role-title">Sr Product Designer</h3>
           <p class="role-desc">Product designer on MarketingOS, a customer acquisition intelligence platform used by top U.S. insurers; led its product design for the last two years.</p>
+        </article>
+        <article class="role-card">
+          <span class="rl-mark" aria-hidden="true"></span>
+          <div class="role-head"><span class="role-logo">O</span><div class="role-co"><b>Orb Security</b><small>Current role</small></div></div>
+          <div class="role-dates">Dec 2026 — Present</div>
+          <h3 class="role-title">Sr Product Designer</h3>
+          <p class="role-desc">Joined the product team at Orb Security in December 2026.</p>
         </article>
       </div>
 

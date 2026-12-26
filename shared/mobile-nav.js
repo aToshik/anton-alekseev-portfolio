@@ -39,7 +39,7 @@
   panel.innerHTML = '<nav class="mnav-list" aria-label="Pages">' + navLinks.map(function (a, k) {
       return '<a ' + attrs(a) + '><span class="n">' + pad(k + 1) + '</span><span class="t">' + label(a) + '</span>' + (a.hasAttribute('data-note') ? '<span class="soon">Soon</span>' : '') + '</a>';
     }).join('') + '</nav>' +
-    '<div class="mnav-foot"><span class="mnav-status"><i></i>Open to work</span>' +
+    '<div class="mnav-foot">' +
     (themeBtn ? '<button class="mnav-theme" type="button">' + I.moon + I.sun + '<span></span></button>' : '') + '</div>' +
     '<a class="mnav-cta" href="' + mailHref + '"><span>Contact now</span>' + I.arrow + '</a>';
   document.body.appendChild(scrim); document.body.appendChild(panel);
